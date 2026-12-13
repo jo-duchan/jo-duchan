@@ -5,20 +5,10 @@
 
 ### Hi, I'm Duchan 👋
 
-Designer-turned-frontend engineer in Seoul. Two years of design and four of
-engineering taught me both languages of a UI — the one that designs a screen,
-and the one that builds it into components.
+I'm a frontend engineer who started out in UI/UX design. I enjoy building products that bring design and engineering together.
 
-**On quality** — I trust systems over attention. Rules that live only in
-someone's head get skipped on a busy day, so I turn them into linters, commit
-gates, and review requirements. If a rule matters, a pipeline should enforce
-it — not memory.
+I'm currently building and maintaining [tapflow](https://github.com/jo-duchan/tapflow), an open-source, self-hosted mobile QA tool that won a Gold Award at the 2026 Open Source Developer Competition in Korea.
 
-**On AI** — AI writes most of my code. My work has moved to the structure
-around it: the context it reads, the harness it runs in, and the engineering
-that makes delegated code trustworthy. And because I enjoy giving back to the
-ecosystem, that work ships in the open — open-source projects like tapflow
-and a11y-lens, and [Optilify](https://optilify.com), a no-code A/B-testing
-SaaS on Figma prototypes that I run as its sole developer.
+**On quality** — I rely on systems more than individual vigilance. I enforce important rules through linters, validation gates, code reviews, and automated tests. I believe consistent quality comes from how we build software, not just how carefully we write code.
 
-📫 jo_duchan@icloud.com
+**On AI** — AI writes most of my code now. I focus on architecture, building the context and harnesses AI needs to work reliably, and verifying the results through code reviews and automated tests.
