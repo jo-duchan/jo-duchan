@@ -7,7 +7,7 @@
 
 I'm a frontend engineer who started out in UI/UX design. I enjoy building products that bring design and engineering together.
 
-I'm currently building and maintaining [tapflow](https://github.com/jo-duchan/tapflow), an open-source, self-hosted mobile QA tool that won a Gold Award at the 2026 Open Source Developer Competition in Korea.
+I'm currently building and maintaining [tapflow](https://github.com/jo-duchan/tapflow), an open-source, self-hosted mobile QA tool that won a [Gold Award at the 2026 Open Source Developer Competition](https://www.oss.kr/opensource/hub/62843) in Korea.
 
 **On quality** — I rely on systems more than individual vigilance. I enforce important rules through linters, validation gates, code reviews, and automated tests. I believe consistent quality comes from how we build software, not just how carefully we write code.
 
