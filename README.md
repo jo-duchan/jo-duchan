@@ -21,6 +21,4 @@ ecosystem, that work ships in the open — open-source projects like tapflow
 and a11y-lens, and [Optilify](https://optilify.com), a no-code A/B-testing
 SaaS on Figma prototypes that I run as its sole developer.
 
-**Writing** — [Medium](https://medium.com/@duchanjo)
-
 📫 jo_duchan@icloud.com
